@@ -13,7 +13,7 @@ export function Layout() {
             <SidebarTrigger className="-ml-1" />
             <div className="flex flex-1 items-center justify-between">
               <h1 className="text-lg font-semibold tracking-tight">
-                EA1 – Bilderkennung mit ml5.js
+                EA2 – Regression mit FFNN
               </h1>
               <div className="flex items-center gap-4 text-sm text-text-subinfo">
                 <span>Deep Learning</span>
@@ -24,8 +24,8 @@ export function Layout() {
               </div>
             </div>
           </header>
-          <main className="flex-1 overflow-auto p-8">
-            <div className="mx-auto max-w-5xl">
+          <main className="flex-1 min-w-0 overflow-x-hidden p-8 w-full">
+            <div className="mx-auto w-full max-w-[1400px] overflow-hidden">
               <Outlet />
             </div>
           </main>
